@@ -7,7 +7,7 @@ main:
 		push cs         
 		pop ds      ; Be Carfule : You should prepare Your Data Segment "DS", 
 					; bcz it will be used to refrence labels and variables, 
-					; therwise you will refrence the jungle :).
+					; Otherwise you will refrence the jungle :).
 		 
 		 mov si, stage2_msg
 		 call printstring
