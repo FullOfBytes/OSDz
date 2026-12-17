@@ -1,6 +1,6 @@
 Prerequisites :
 - Linux Machine 32bits / 64bits, I'm using ubuntu 20.04
-- Nasm, GCC, MAKE
+- Nasm, GCC, Qemu, MAKE
 - mtools
 - Okteta Hex-editor
 
