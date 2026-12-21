@@ -7,3 +7,6 @@ Prerequisites :
 
 To build:
 - make run
+To debug:
+- open a new terminal and execute : make debug
+- in another terminal and within the same folder execute : gdb 
