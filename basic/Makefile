@@ -1,10 +1,10 @@
 .PHONY: clean all run debug disass
 
 
-all: boot.bin stage2.bin hdimage
+all: satge1.bin stage2.bin hdimage
 
 stage1.bin: stage1.asm
-	nasm -f bin -o boot.bin stage1.asm
+	nasm -f bin -o stage1.bin stage1.asm
 
 stage2.bin: stage2.asm
 	nasm -f bin -o stage2.bin stage2.asm
